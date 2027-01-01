@@ -4,7 +4,7 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Milo Ivir <mail@milotype.de>, 2025
+# Milo Ivir <mail@milotype.de>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -13,7 +13,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-24 09:26+0200\n"
 "PO-Revision-Date: 2025-09-23 12:17+0000\n"
-"Last-Translator: Milo Ivir <mail@milotype.de>, 2025\n"
+"Last-Translator: Milo Ivir <mail@milotype.de>, 2026\n"
 "Language-Team: Croatian (Croatia) (https://app.transifex.com/pluginsGLPI/teams/73419/hr_HR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -38,9 +38,9 @@ msgstr "Automatska radnja nije pokrenuta"
 #: templates/addressing.html.twig:228 templates/reserveip.html.twig:222
 msgid "Comment"
 msgid_plural "Comments"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Komentar"
+msgstr[1] "Komentara"
+msgstr[2] "Komentara"
 
 #: templates/addressing.html.twig:267
 msgid "Default fields for reservation"
@@ -79,16 +79,16 @@ msgstr "Izradi izvještaje"
 #: src/Profile.php:80
 msgid "IP Addressing"
 msgid_plural "IP Addressing"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "IP adresiranje"
+msgstr[1] "IP adresiranja"
+msgstr[2] "IP adresiranja"
 
 #: templates/reserveip.html.twig:104
 msgid "IP address"
 msgid_plural "IP addresses"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "IP adresa"
+msgstr[1] "IP adrese"
+msgstr[2] "IP adresa"
 
 #: ajax/addressing.php:72 src/Ping_Equipment.php:106
 #: src/Ping_Equipment.php:122 src/Report.php:301 src/Report.php:313
@@ -131,7 +131,7 @@ msgstr "Pokreni ping za svaki izvještaj o ip adresama"
 
 #: templates/reserveip.html.twig:193
 msgid "MAC address"
-msgstr ""
+msgstr "MAC adresa"
 
 #: src/Addressing.php:902 src/Addressing.php:906
 #: templates/pinginfo.html.twig:62 templates/pinginfo.html.twig:68
@@ -142,7 +142,7 @@ msgstr "Ručno pokretanje pinga"
 #: templates/addressing.html.twig:55 templates/filter.html.twig:58
 #: templates/reserveip.html.twig:122
 msgid "Name"
-msgstr ""
+msgstr "Ime"
 
 #: templates/reserveip.html.twig:161
 msgid "Name already in use"
@@ -150,7 +150,7 @@ msgstr "Ime se već koristi"
 
 #: templates/reserveip.html.twig:211
 msgid "Network"
-msgstr ""
+msgstr "Mreža"
 
 #: src/Ping_Equipment.php:143
 msgid "No IP for this equipment"
@@ -178,7 +178,7 @@ msgstr "Ime objekta"
 
 #: templates/reserveip.html.twig:166
 msgid "Ok you can use this name"
-msgstr ""
+msgstr "U redu, možeš koristiti ovo ime"
 
 #: src/Addressing.php:112
 msgid "Ping free IP"
@@ -195,7 +195,7 @@ msgstr "Ping rezultat"
 
 #: src/Ping_Equipment.php:158
 msgid "Ping unavailable in cloud mode"
-msgstr ""
+msgstr "Ping nije dostupan u cloud modusu"
 
 #: src/Addressing.php:833 src/Addressing.php:894 src/Ping_Equipment.php:327
 #: src/Report.php:938 src/ReserveIp.php:221
@@ -258,11 +258,11 @@ msgstr "Ista IP adresa"
 #: templates/config.html.twig:109 templates/profile.html.twig:34
 msgctxt "button"
 msgid "Save"
-msgstr ""
+msgstr "Spremi"
 
 #: templates/reserveip.html.twig:185
 msgid "Status"
-msgstr ""
+msgstr "Status"
 
 #: src/Report.php:521 src/Report.php:968
 msgid "Success"
@@ -282,7 +282,7 @@ msgstr "Prikaz stavki ovisi o ovim kriterijima"
 
 #: templates/filter.html.twig:76 templates/reserveip.html.twig:116
 msgid "Type"
-msgstr ""
+msgstr "Vrsta"
 
 #: templates/addressing.html.twig:210
 msgid "Use Ping"
@@ -290,7 +290,7 @@ msgstr "Koristi ping"
 
 #: templates/config.html.twig:75
 msgid "Use Ping on IP ranges"
-msgstr ""
+msgstr "Koristi ping na IP rasponima"
 
 #: src/Profile.php:60
 msgid "Use ping on equipment form"
