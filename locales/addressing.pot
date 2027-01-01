@@ -8,104 +8,65 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-03 15:00+0000\n"
+"POT-Creation-Date: 2027-01-01 06:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-#: templates/report_ip_list.html.twig templates/ping_equipment_form.html.twig
-#: templates/pinginfo.html.twig src/Report.php:384 hook.php:346
-msgid "Ping result"
+#: templates/reserveip.html.twig templates/ping_ip_form.html.twig
+#: ajax/ping.php:107
+msgid ""
+"A ping has just been run for this address, please retry in a few seconds"
 msgstr ""
 
-#: templates/report_ip_list.html.twig src/Report.php:386
-msgid "Reservation"
+#: templates/reserveip.html.twig ajax/ping.php:108
+msgid "A ping is already running, please retry in a few seconds"
 msgstr ""
 
-#: templates/report_ip_list.html.twig templates/ping_equipment_form.html.twig
-#: ajax/addressing.php:116
-msgid "IP ping"
+#: templates/reserveip.html.twig templates/ping_ip_form.html.twig
+#: templates/report.html.twig src/Report.php:272
+msgid "Ping: no response - free IP"
 msgstr ""
 
-#: templates/report_ip_list.html.twig templates/pinginfo.html.twig
-msgid "Automatic action has not be launched"
+#: templates/reserveip.html.twig templates/ping_ip_form.html.twig
+#: templates/report.html.twig src/Report.php:264
+msgid "Ping: got a response - used IP"
 msgstr ""
 
-#: templates/report_ip_list.html.twig templates/pinginfo.html.twig
-msgid "Last ping attempt"
+#: templates/reserveip.html.twig
+msgid "Name already in use"
 msgstr ""
 
-#: templates/report_ip_list.html.twig
-msgid "Reserved Address"
-msgstr ""
-
-#: templates/report_ip_list.html.twig
-msgid "Reserve IP"
-msgstr ""
-
-#: templates/report_ip_list.html.twig src/ReserveIp.php:48
-msgid "IP reservation"
-msgstr ""
-
-#: templates/filter_list.html.twig
-msgid "Add a filter"
-msgstr ""
-
-#: templates/filter_list.html.twig templates/report.html.twig
-#: templates/addressing.html.twig src/Filter.php:50
-msgid "Filter"
-msgid_plural "Filters"
-msgstr[0] ""
-msgstr[1] ""
-
-#: templates/filter_list.html.twig templates/addressing.html.twig
-#: templates/filter.html.twig src/Addressing.php:241 src/Addressing.php:345
-msgid "First IP"
-msgstr ""
-
-#: templates/filter_list.html.twig templates/addressing.html.twig
-#: templates/filter.html.twig src/Addressing.php:249 src/Addressing.php:350
-msgid "Last IP"
-msgstr ""
-
-#: templates/ping_equipment_form.html.twig
-msgid "No IP for this equipment"
-msgstr ""
-
-#: templates/reserveip_result.html.twig
-msgid "The address has been reserved"
-msgstr ""
-
-#: templates/reserveip_result.html.twig
-msgid "The address could not be reserved"
+#: templates/reserveip.html.twig
+msgid "Ok you can use this name"
 msgstr ""
 
 #: templates/config.html.twig
 msgid "Display"
 msgstr ""
 
-#: templates/config.html.twig templates/report.html.twig
-#: templates/addressing.html.twig
+#: templates/config.html.twig templates/addressing.html.twig
+#: templates/report.html.twig
 msgid "Assigned IP"
 msgstr ""
 
-#: templates/config.html.twig templates/report.html.twig
-#: templates/addressing.html.twig
+#: templates/config.html.twig templates/addressing.html.twig
+#: templates/report.html.twig
 msgid "Free IP"
 msgstr ""
 
-#: templates/config.html.twig templates/report.html.twig
-#: templates/addressing.html.twig
+#: templates/config.html.twig templates/addressing.html.twig
+#: templates/report.html.twig
 msgid "Same IP"
 msgstr ""
 
-#: templates/config.html.twig templates/report.html.twig
-#: templates/addressing.html.twig
+#: templates/config.html.twig templates/addressing.html.twig
+#: templates/report.html.twig
 msgid "Reserved IP"
 msgstr ""
 
@@ -137,43 +98,39 @@ msgstr ""
 msgid "MacOSX ping"
 msgstr ""
 
-#: templates/report.html.twig
-msgid "Number of free IP"
+#: templates/filter_list.html.twig
+msgid "Add a filter"
 msgstr ""
 
-#: templates/report.html.twig
-msgid "Number of reserved IP"
+#: templates/filter_list.html.twig templates/addressing.html.twig
+#: templates/report.html.twig src/Filter.php:50
+msgid "Filter"
+msgid_plural "Filters"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/filter_list.html.twig templates/addressing.html.twig
+#: templates/filter.html.twig src/Addressing.php:241 src/Addressing.php:345
+msgid "First IP"
 msgstr ""
 
-#: templates/report.html.twig
-msgid "Number of assigned IP (no doubles)"
+#: templates/filter_list.html.twig templates/addressing.html.twig
+#: templates/filter.html.twig src/Addressing.php:249 src/Addressing.php:350
+msgid "Last IP"
 msgstr ""
 
-#: templates/report.html.twig
-msgid "Number of doubles IP"
+#: templates/ping_equipment_form.html.twig templates/report_ip_list.html.twig
+#: ajax/addressing.php:116
+msgid "IP ping"
 msgstr ""
 
-#: templates/report.html.twig templates/reserveip.html.twig
-#: templates/ping_ip_form.html.twig src/Report.php:263
-msgid "Ping: got a response - used IP"
+#: templates/ping_equipment_form.html.twig templates/report_ip_list.html.twig
+#: templates/pinginfo.html.twig src/Report.php:385 hook.php:348
+msgid "Ping result"
 msgstr ""
 
-#: templates/report.html.twig templates/reserveip.html.twig
-#: templates/ping_ip_form.html.twig src/Report.php:271
-msgid "Ping: no response - free IP"
-msgstr ""
-
-#: templates/report.html.twig templates/pinginfo.html.twig
-msgctxt "button"
-msgid "Manual launch of ping"
-msgstr ""
-
-#: templates/report.html.twig
-msgid "Ping is disabled in the plugin configuration"
-msgstr ""
-
-#: templates/report.html.twig
-msgid "Real free IP (Ping=KO)"
+#: templates/ping_equipment_form.html.twig
+msgid "No IP for this equipment"
 msgstr ""
 
 #: templates/addressing.html.twig templates/filter.html.twig
@@ -197,29 +154,72 @@ msgstr ""
 msgid "Default fields for reservation"
 msgstr ""
 
-#: templates/reserveip.html.twig templates/ping_ip_form.html.twig
-#: ajax/ping.php:106
-msgid ""
-"A ping has just been run for this address, please retry in a few seconds"
+#: templates/reserveip_result.html.twig
+msgid "The address has been reserved"
 msgstr ""
 
-#: templates/reserveip.html.twig ajax/ping.php:107
-msgid "A ping is already running, please retry in a few seconds"
-msgstr ""
-
-#: templates/reserveip.html.twig
-msgid "Name already in use"
-msgstr ""
-
-#: templates/reserveip.html.twig
-msgid "Ok you can use this name"
+#: templates/reserveip_result.html.twig
+msgid "The address could not be reserved"
 msgstr ""
 
 #: templates/ping_ip_form.html.twig ajax/updatepinginfo.php:67
 msgid "Ping is disabled for this IP range"
 msgstr ""
 
-#: templates/pinginfo.html.twig hook.php:384
+#: templates/report.html.twig
+msgid "Number of free IP"
+msgstr ""
+
+#: templates/report.html.twig
+msgid "Number of reserved IP"
+msgstr ""
+
+#: templates/report.html.twig
+msgid "Number of assigned IP (no doubles)"
+msgstr ""
+
+#: templates/report.html.twig
+msgid "Number of doubles IP"
+msgstr ""
+
+#: templates/report.html.twig templates/pinginfo.html.twig
+msgctxt "button"
+msgid "Manual launch of ping"
+msgstr ""
+
+#: templates/report.html.twig
+msgid "Ping is disabled in the plugin configuration"
+msgstr ""
+
+#: templates/report.html.twig
+msgid "Real free IP (Ping=KO)"
+msgstr ""
+
+#: templates/report_ip_list.html.twig src/Report.php:387
+msgid "Reservation"
+msgstr ""
+
+#: templates/report_ip_list.html.twig templates/pinginfo.html.twig
+msgid "Automatic action has not be launched"
+msgstr ""
+
+#: templates/report_ip_list.html.twig templates/pinginfo.html.twig
+msgid "Last ping attempt"
+msgstr ""
+
+#: templates/report_ip_list.html.twig
+msgid "Reserved Address"
+msgstr ""
+
+#: templates/report_ip_list.html.twig
+msgid "Reserve IP"
+msgstr ""
+
+#: templates/report_ip_list.html.twig src/ReserveIp.php:48
+msgid "IP reservation"
+msgstr ""
+
+#: templates/pinginfo.html.twig hook.php:386
 msgid "Ping informations not available"
 msgstr ""
 
@@ -227,79 +227,36 @@ msgstr ""
 msgid "Problem detected with the IP Range"
 msgstr ""
 
-#: front/config.php:50 front/config.form.php:50
-msgid "Please activate the plugin"
+#: src/Report.php:207
+msgid "Restricted access"
 msgstr ""
 
-#: front/addressing.form.php:58 front/addressing.form.php:97
-msgid "Problem when adding, required fields are not here"
+#: src/Report.php:392
+msgid "Success"
 msgstr ""
 
-#: setup.php:95 src/Addressing.php:73 src/Profile.php:76 src/IpComment.php:44
-#: src/PingInfo.php:277
+#: src/Report.php:393
+msgid "Failed"
+msgstr ""
+
+#: src/Report.php:408
+msgid "Reserved"
+msgstr ""
+
+#: src/Profile.php:53
+msgid "Generate reports"
+msgstr ""
+
+#: src/Profile.php:59
+msgid "Use ping on equipment form"
+msgstr ""
+
+#: src/Profile.php:79 src/IpComment.php:44 src/PingInfo.php:277
+#: src/Addressing.php:73 setup.php:95
 msgid "IP Addressing"
 msgid_plural "IP Addressing"
 msgstr[0] ""
 msgstr[1] ""
-
-#: src/Addressing.php:193
-msgid "Ping free IP"
-msgstr ""
-
-#: src/Addressing.php:343 src/Addressing.php:384 src/ReserveIp.php:92
-#: src/ReserveIp.php:107 src/ReserveIp.php:121 src/ReserveIp.php:134
-#: src/ReserveIp.php:140
-msgid "Invalid data !!"
-msgstr ""
-
-#: src/Addressing.php:394
-msgid "The last IP address must be greater than or equal to the first one"
-msgstr ""
-
-#: src/Addressing.php:404 src/Addressing.php:524
-#, php-format
-msgid "The IP range is too wide: %d addresses at most"
-msgstr ""
-
-#: src/Addressing.php:941
-msgid "Transfer"
-msgstr ""
-
-#: src/Report.php:206
-msgid "Restricted access"
-msgstr ""
-
-#: src/Report.php:391
-msgid "Success"
-msgstr ""
-
-#: src/Report.php:392
-msgid "Failed"
-msgstr ""
-
-#: src/Report.php:407
-msgid "Reserved"
-msgstr ""
-
-#: src/Profile.php:50
-msgid "Generate reports"
-msgstr ""
-
-#: src/Profile.php:56
-msgid "Use ping on equipment form"
-msgstr ""
-
-#: src/Filter.php:125
-msgid "Invalid item type"
-msgstr ""
-
-#: src/Ping_Equipment.php:150
-msgid "Ping unavailable in cloud mode"
-msgstr ""
-
-#: src/ReserveIp.php:283
-msgid "Object's name"
-msgstr ""
 
 #: src/PingInfo.php:321
 msgid "Launch ping for each ip report"
@@ -315,6 +272,57 @@ msgstr ""
 msgid "Ping stopped after %d seconds"
 msgstr ""
 
+#: src/Addressing.php:193
+msgid "Ping free IP"
+msgstr ""
+
+#: src/Addressing.php:343 src/Addressing.php:384 src/ReserveIp.php:125
+#: src/ReserveIp.php:140 src/ReserveIp.php:154 src/ReserveIp.php:167
+#: src/ReserveIp.php:173
+msgid "Invalid data !!"
+msgstr ""
+
+#: src/Addressing.php:394
+msgid "The last IP address must be greater than or equal to the first one"
+msgstr ""
+
+#: src/Addressing.php:404 src/Addressing.php:524
+#, php-format
+msgid "The IP range is too wide: %d addresses at most"
+msgstr ""
+
+#: src/Addressing.php:934
+msgid "Transfer"
+msgstr ""
+
+#: src/Filter.php:125
+msgid "Invalid item type"
+msgstr ""
+
+#: src/ReserveIp.php:316
+msgid "Object's name"
+msgstr ""
+
+#: src/Ping_Equipment.php:150
+msgid "Ping unavailable in cloud mode"
+msgstr ""
+
+#: hook.php:382
+msgid "Last ping OK"
+msgstr ""
+
+#: hook.php:384
+msgid "Last ping KO"
+msgstr ""
+
+#: front/config.form.php:50 front/config.php:50
+msgid "Please activate the plugin"
+msgstr ""
+
+#: front/addressing.form.php:58 front/addressing.form.php:97
+msgid "Problem when adding, required fields are not here"
+msgstr ""
+
 #: ajax/updatepinginfo.php:79
 #, php-format
 msgid "The ping of this range has just been run, please wait %d seconds"
@@ -322,12 +330,4 @@ msgstr ""
 
 #: ajax/updatepinginfo.php:94
 msgid "A ping of this range is already running"
-msgstr ""
-
-#: hook.php:380
-msgid "Last ping OK"
-msgstr ""
-
-#: hook.php:382
-msgid "Last ping KO"
 msgstr ""
